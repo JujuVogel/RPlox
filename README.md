@@ -2,6 +2,11 @@
 
 A rust written version of the 1986 George and Jerry Stamwer game.
 
+## Dependencies
+
+This project uses Bevy and cargo
+-> See Cargo.toml
+
 ## Authors :
 
 Entirely made by Julian Vogel
