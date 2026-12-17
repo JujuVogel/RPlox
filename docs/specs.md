@@ -24,8 +24,8 @@ This document contains specifications of the RPlox project and it's (general) TO
 
 ## Todo list
 
-- [ ] Open a window
-- [ ] Generate a plox on screen
+- [x] Open a window
+- [x] Generate a plox on screen
 - [ ] Create game field (6x13 grid)
 - [ ] Make the plox fall
 - [ ] Generate random ploxes
