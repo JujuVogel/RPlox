@@ -7,6 +7,11 @@ A rust written version of the 1986 George and Jerry Stamwer game.
 This project uses Bevy and cargo  
 -> See Cargo.toml
 
+## References
+
+I mainly used documentation from the official https://bevy.org and https://doc.rust-lang.org websites.
+Including this example found on bevy learning assets : https://github.com/corbamico/bevy-tetris/blob/main/src/main.rs
+
 ## Authors :
 
 Entirely made by Julian Vogel
